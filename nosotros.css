@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0a090a;
+  color: #ffffff;
+ }
+
+
+.conlink a {
+  text-decoration: none;
+  color: white;
+  background-color: #4cff38;
+  padding: 0.7rem 1.5rem;
+  border-radius: 4px;
+
+}
+
+
+html, body {
+  height: 125%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  padding: 2rem;
+  text-align: center;
+}
+.footer{
+  font-size: 75%;
+  text-align: center;
+}
+@media (max-width: 768px) {
+    .conlink {
+        flex-basis: 100%;
+    }
+    .conlink a {
+      margin-bottom: 1rem;
+      display: inline-block;
+    }
+    .footer {
+        font-size: 10%;
+        text-align: center;
+    }
+
+}
+
